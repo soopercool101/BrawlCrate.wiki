@@ -15,7 +15,7 @@ Items with ~~strikethroughs~~ are not being included for one reason or another. 
 - [X] Fix bug in which exporting a model with "`<null>`" textures would crash the program
  
 ### BrawlCrate v0.26 Hotfix 1 - (5/16/2019)
-- [ ] Fix issue where shaders could not be properly selected
+- [X] Fix issue where shaders could not be properly selected
 - [X] Property grid no longer expands all items by default
  
 ### BrawlCrate v0.26 - (5/16/2019)
