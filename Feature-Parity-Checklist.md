@@ -4,6 +4,8 @@ Items denoted with † were already included in BrawlBox source (including due t
 
 Items with ~~strikethroughs~~ are not being included for one reason or another. These will be explained on the same line.
 
+For bugfixes, a checkmark indicates that the indicated bug is not in NEXT, not necessarily that the specific fix has been ported.
+
 ### BrawlCrate v0.26 Hotfix 2 - (7/8/2019)
 - [X] Fix issue in which Shaders could be initialized with null names
 - [ ] Fix crashes caused by VIS0 syncing
