@@ -79,7 +79,7 @@ For bugfixes, a checkmark indicates that the indicated bug is not in NEXT, not n
 - [ ] Fix bug in which opening a recent file that no longer exists would softlock the program
 - [ ] Fix bug in which exporting a model without a valid skeleton as a dae would crash the program
 - [ ] Fix Force Delete option for MDL0 Objects doing a regular delete call instead
-- [ ] Fix various issues surrounding Discord Rich Presence
+- [X] Fix various issues surrounding Discord Rich Presence
  
 ### BrawlCrate v0.24 Hotfix 1 - (3/21/2019)
 - [X] Fixes bug in which installation paths with spaces would always fail Color Smashing
