@@ -9,9 +9,9 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 ### BrawlCrate v0.26 Hotfix 2 - (7/8/2019)
 - [X] Fix issue in which Shaders could be initialized with null names
 - [ ] Fix crashes caused by VIS0 syncing
-- [ ] Fix crashes when moving vertices
+- [X] Fix crashes when moving vertices
 - [X] Fix issue where an exported DAE could not be reimported
-- [ ] Fix bug in which vertex edits could not be saved
+- [X] Fix bug in which vertex edits could not be saved
 - [X] Fix bug in which Final Smash flags for Fighter Configs switched the None/Single flag
 - [ ] Fix bug in which generating metal materials for a model that doesn't currently have them would result in the metal texture being set to "`<null>`"
 - [X] Fix bug in which exporting a model with "`<null>`" textures would crash the program
