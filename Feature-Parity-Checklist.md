@@ -49,7 +49,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [ ] Fix crash when importing Indexed8 pngs which do not have valid palettes
 - [ ] Fix crashes when previewing a MDL0 Object that has been recently edited
 - [ ] Fix bug where importing a DAE could instantiate bones with NaN transform values
-- [ ] Fix bug where recent files list only populated when opening from File -> Open rather than opening a file directly
+- [X] Fix bug where recent files list only populated when opening from File -> Open rather than opening a file directly
  
 ### BrawlCrate v0.25b Hotfix 1 - (4/18/2019)
 - [X] Fix issue where buffers between a module's last data section and imports section wouldn't be respected
