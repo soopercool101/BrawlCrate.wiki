@@ -23,7 +23,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 ### BrawlCrate v0.26 - (5/16/2019)
 - [ ] Metal material generation should completely match Brawl
 - [ ] Metal Texture is now saved as a property and is used when generating metals (including using AutoMetal)
-- [ ] RTSC Entries now show slot # in their name
+- [X] RTSC Entries now show slot # in their name
 - [ ] Shaders now parse with a space in their name
 - [ ] ~~COLLADA dae files now serialize as v1.4.1 rather than v1.5.0~~ (Broken)
 - [X] ".masq" is now a valid filetype
@@ -70,8 +70,8 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] Add support for editing of Masquerade structures
 - [X] Can now open linked costume files directly from CSSC files
 - [X] Can now associate the program with generic dat and bin files
-- [ ] Add birthday easter eggs (try using the program on April 8th!)
-- [ ] Improve CSSC implementation
+- [X] Add birthday easter eggs (try using the program on April 8th!)
+- [X] Improve CSSC implementation
 - [X] Update collision material names
 - [X] ComboBoxes in the collision editors now properly stretch
 - [X] Various Canary improvements
