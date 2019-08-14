@@ -24,7 +24,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [ ] Metal material generation should completely match Brawl
 - [ ] Metal Texture is now saved as a property and is used when generating metals (including using AutoMetal)
 - [X] RTSC Entries now show slot # in their name
-- [ ] Shaders now parse with a space in their name
+- [X] Shaders now parse with a space in their name
 - [ ] ~~COLLADA dae files now serialize as v1.4.1 rather than v1.5.0~~ (Broken)
 - [X] ".masq" is now a valid filetype
 - [X] Property Grid now expands all submenus by default†
