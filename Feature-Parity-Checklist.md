@@ -198,12 +198,12 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
  
 ### BrawlCrate v0.19 - (12/25/2018)
 - [X] Greatly improved settings menu organization
-- [ ] Improved Classic mode parsing
-  - [ ] Can now directly edit battle types (Free-for-all, Teams, or Horde battles)
-  - [ ] Parses Ally flag for CPUs
-  - [ ] Parses CPU Level for AI
-  - [ ] Better parsing for AI Type flags
-  - [ ] Replacing fighters will no longer crash the editor
+- [X] Improved Classic mode parsing
+  - [X] Can now directly edit battle types (Free-for-all, Teams, or Horde battles)
+  - [X] Parses Ally flag for CPUs
+  - [X] Parses CPU Level for AI
+  - [X] Better parsing for AI Type flags
+  - [X] Replacing fighters will no longer crash the editor
 - [X] Canary system overhauled to use a more stable hook
  
 ### BrawlCrate v0.18 Hotfix 1 - (12/21/2018)
@@ -460,7 +460,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
     - [ ] Smashville (with or without villagers)
   - [ ] Custom
     - [ ] Sky Sanctuary Zone
-- [ ] Event Match fighter nodes now properly update name when fighter ID is changed
+- [X] Event Match fighter nodes now properly update name when fighter ID is changed
 - [X] Classic Mode fighter nodes now initialize to "none" when using ID 0xFF
 - [ ] Additional GEG1 parsing (AdditionalHP and StartingAction)
 - [X] Fixed bug in which importing a png texture would resize the UI improperly on select systems
@@ -471,7 +471,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
  
 ### StageBox v0.9 Hotfix 2 - (8/16/2018)
 - [ ] Fixed bug in which PAT0 nodes would not function properly when an ARC is opened
-- [ ] Fixed saving of Common2MiscDataNodes to match Brawl's implementation
+- [X] Fixed saving of Common2MiscDataNodes to match Brawl's implementation
 - [ ] Added parsing for GIB2 (Item Boxes) nodes in SSE files
 - [ ] Improved parsing for GEG1 nodes
   - [ ] "DifficultyID" renamed to "SpawnID"
@@ -479,7 +479,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [ ] Added icons for the following SSE files: GCAM, GIB2, GITM
  
 ### StageBox v0.9 Hotfix 1 - (8/10/2018)
-- [ ] Fixed bug in which opening files directly (open the editor by using open with on a file) would cause a new customlists folder to be generated in the location of the file itself
+- [X] Fixed bug in which opening files directly (open the editor by using open with on a file) would cause a new customlists folder to be generated in the location of the file itself
  
 ### StageBox v0.9 - (8/10/2018)
 - [X] Fixed BrawlBox bug in which saving an edited module would change offsets due to buffers not being maintained
