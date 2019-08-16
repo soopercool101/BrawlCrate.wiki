@@ -63,9 +63,9 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] Fix bug in which directly opening a file would cause crashes
  
 ### BrawlCrate v0.25 - (4/15/2019)
-- [ ] Improve parsing and editing of ItmGeneration tables
-  - [ ] ItmFreq nodes now use a new icon
-  - [ ] Swap action and subaction (were parsed as the opposite of what they are)
+- [X] Improve parsing and editing of ItmGeneration tables
+  - [X] ItmFreq nodes now use a new icon
+  - [X] Swap action and subaction (were parsed as the opposite of what they are)
 - [ ] Add metal material previewing (press "M" in the model viewer)
 - [X] Add support for editing of Masquerade structures
 - [X] Can now open linked costume files directly from CSSC files
