@@ -438,7 +438,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] Fix instabilities with model counters
 - [ ] Added automatic generation of SpyCloak materials for characters
 - [ ] Loop Previewing now defaults to what the selected animation's loop value is
-- [ ] Restored BoneFlag editing from BrawlBox v0.67b
+- [X] Restored BoneFlag editing from BrawlBox v0.67b
 - [ ] Added basic sorting functionality to folders (note, simple alphabetical sort. Need to come up with a better algorithm that works with multiple digit numbers)
 - [ ] Added easy imports of commonly used files from https://github.com/soopercool101/BrawlCommonFiles/
   - [ ] Static Model
