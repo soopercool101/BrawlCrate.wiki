@@ -548,11 +548,11 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
  
 ### StageBox v0.7 - (7/10/2018)
 - [X] Issue reporter now also links to the Discord (It's more helpful to me to know more specifics of what causes the crashes)
-- [ ] Improved texture renderer to match Brawl's implementation
-  - [ ] Textures now load from the BRRES containing the model before checking anywhere else in the ARC
-  - [ ] Textures are now case-sensitive
-  - [ ] Textures will not be loaded from different ARCs than the model
-  - [ ] After the initial check for textures within the BRRES, now only searches within TextureDatas (Has this behavior on stages only; not sure if this is the implementation for all of Brawl's files)
+- [X] Improved texture renderer to match Brawl's implementation
+  - [X] Textures now load from the BRRES containing the model before checking anywhere else in the ARC
+  - [X] Textures are now case-sensitive
+  - [X] Textures will not be loaded from different ARCs than the model
+  - [X] After the initial check for textures within the BRRES, now only searches within TextureDatas ~~(Has this behavior on stages only; not sure if this is the implementation for all of Brawl's files)~~
 - [X] Improved both collision editors
   - [X] Both collision editors both update planes immediately when grabbable ledges are changed
   - [X] Both collision editors no longer crash when drawing a new collision from two or more points when no planes are selected. Now draws collision planes from each selected point to the target (merges them if they are all from the same collision object)
