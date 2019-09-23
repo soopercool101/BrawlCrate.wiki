@@ -425,7 +425,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] Merge, Split, and Flip buttons on the collision editor now properly mark the collision node as in need of saving
 - [ ] Deleting a TEX0 now prompts you to choose whether you'd like to delete the associated PLT0 if one exists
 - [ ] ~~Fixed bug in which the "Import PNGs with Palettes" setting does not set properly in the settings~~ Setting removed
-- [ ] Removed MRGC save option from ARCs (was not set up to do anything at all)
+- [X] Removed MRGC save option from ARCs (was not set up to do anything at all)
  
 ### BrawlCrate v0.10 Hotfix 1 - (9/9/2018)
 - [ ] Added "Replace Camera" option to STPM files
@@ -510,10 +510,10 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
     - [ ] Parsed and made it editable and addable to BLOCs
   - [ ] GMOV (Movable Ground)
     - [ ] Parsed path index
-- [ ] Interpolition reverted to BrawlBox v0.71, where it correctly maintains some animation quirks present in game that don't appear in-editor for newer versions
-- [ ] Added support for adding new entries to the Classic Stage Table
+- [X] Interpolition reverted to BrawlBox v0.71, where it correctly maintains some animation quirks present in game that don't appear in-editor for newer versions
+- [X] Added support for adding new entries to the Classic Stage Table
 - [ ] Updated icons for users with dark themes
-- [ ] Fixed crash when viewing rel entries when hex viewer is active
+- [X] Fixed crash when viewing rel entries when hex viewer is active
 - [X] Fixed glitch in which closing a file in-editor would not remove the file path from the title bar†
 - [ ] Fixed glitch in which returning to the "Find" menu from the Section Editor would not correctly allow you to type in hex values if hex was the last selected option
 - [ ] Fixed crash when pasting hex into find window on the Section Editor
@@ -522,15 +522,15 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] Added compatibility mode setting, as stages with corrupted models would have those models broken immediately on open, or wouldn't open at all, due to the model counter from v0.8
 - [ ] ~~Switched Zelda/Sheik and Samus/ZSS in the fighter list~~ (Redundant with new Fighter List functionality)
 - [ ] ~~Added Project M's Mewtwo and Roy, as well as BrawlEx IDs to the Fighter List (excluding 48, 49, 4A, which are used elsewhere)~~ (Redundant with new Fighter List functionality)
-- [ ] Added additional Classic Mode parsing
-  - [ ] Fighter Scale
-  - [ ] Handicap
-  - [ ] AI type
-  - [ ] Offense Ratio
-  - [ ] Defense Ratio
-  - [ ] Costume ID
-  - [ ] Number of stocks
-  - [ ] Status (Normal/Metal/Invisible)
+- [X] Added additional Classic Mode parsing
+  - [X] Fighter Scale
+  - [X] Handicap
+  - [X] AI type
+  - [X] Offense Ratio
+  - [X] Defense Ratio
+  - [X] Costume ID
+  - [X] Number of stocks
+  - [X] Status (Normal/Metal/Invisible)
  
 ### StageBox v0.8 - (7/15/2018)
 - [ ] Model viewer now defaults to a black background on stages
