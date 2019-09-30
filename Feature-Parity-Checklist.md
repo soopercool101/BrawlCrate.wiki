@@ -29,7 +29,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] ".masq" is now a valid filetype
 - [X] Property Grid now expands all submenus by default†
 - [X] Property Grid now saves position when switching between two objects of the same type
-- [ ] Fix texture rendering to match Brawl when previewing PAT0 animations
+- [X] Fix texture rendering to match Brawl when previewing PAT0 animations
 - [ ] Fix crash bugs on model import
 - [ ] Add various additional shortcut keys
 - [ ] Improve organization and fix typos on Model Previewer
@@ -89,10 +89,10 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] Redirect Nodes now redirect to a specific node, rather than a static index (helps prevent Redirect corruption)
 - [ ] Add ability to add new Redirect Nodes to an ARC
 - [X] Redirect Nodes are given better names to more properly show what they do
-- [ ] Texture renderer updated to be more Brawl accurate
-  - [ ] Textures are now loaded locally from the containing ARC
-  - [ ] Textures now only load from BRRES's of the same group
-  - [ ] If textures aren't found in an MDL0's containing BRRES, textures now only load from Texture Datas (or Texture Data Redirects)
+- [X] Texture renderer updated to be more Brawl accurate
+  - [X] Textures are now loaded locally from the containing ARC
+  - [X] Textures now only load from BRRES's of the same group
+  - [X] If textures aren't found in an MDL0's containing BRRES, textures now only load from Texture Datas (or Texture Data Redirects)
 - [ ] Previewing a Collision Data now only shows models from the same ARCEntry Group (with redirect support)
 - [X] HavokData is now parsed as "Havok Data"
 - [ ] AutoMetal setting for models moved to the "G3D Model" section
