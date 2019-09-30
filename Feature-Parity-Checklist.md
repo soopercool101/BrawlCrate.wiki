@@ -602,28 +602,28 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 ### StageBox v0.5 - (5/18/2018)
 - [X] StageBox can now be associated with any file formats BrawlBox v0.77 could be
 - [X] Texture recommending reverted to BrawlBox v0.77 behavior
-- [ ] Added "Duplicate" functionality to the following file formats:
-  - [ ] ARC
-  - [ ] BRRES
-  - [ ] CHR0
-  - [ ] CLR0
-  - [ ] COLL
-  - [ ] MDL0
-  - [ ] MSBin
-  - [ ] PAT0
-  - [ ] SCLA
-  - [ ] SHP0
-  - [ ] SRT0
-  - [ ] STDT
-  - [ ] STPM
-  - [ ] TBCL
-  - [ ] TBGC
-  - [ ] TBGD
-  - [ ] TBGM
-  - [ ] TBLV
-  - [ ] TBRM
-  - [ ] TBST
-  - [ ] VIS0
+- [X] Added "Duplicate" functionality to the following file formats:
+  - [X] ARC
+  - [X] BRRES
+  - [X] CHR0
+  - [X] CLR0
+  - [X] COLL
+  - [X] MDL0
+  - [X] MSBin
+  - [X] PAT0
+  - [X] SCLA
+  - [X] SHP0
+  - [X] SRT0
+  - [X] STDT
+  - [X] STPM
+  - [X] TBCL
+  - [X] TBGC
+  - [X] TBGD
+  - [X] TBGM
+  - [X] TBLV
+  - [X] TBRM
+  - [X] TBST
+  - [X] VIS0
 - [X] Collisions with the pass-through flag that are not floors now render as yellower versions of their original color
 - [X] Renamed some more collision materials:†
   - [X] "Unknown1" -> "UnknownDustless"
