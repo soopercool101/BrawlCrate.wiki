@@ -66,7 +66,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] Improve parsing and editing of ItmGeneration tables
   - [X] ItmFreq nodes now use a new icon
   - [X] Swap action and subaction (were parsed as the opposite of what they are)
-- [ ] Add metal material previewing (press "M" in the model viewer)
+- [X] Add metal material previewing (press "M" in the model viewer)
 - [X] Add support for editing of Masquerade structures
 - [X] Can now open linked costume files directly from CSSC files
 - [X] Can now associate the program with generic dat and bin files
