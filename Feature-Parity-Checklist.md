@@ -208,7 +208,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
  
 ### BrawlCrate v0.18 Hotfix 1 - (12/21/2018)
 - [ ] Display IDs for all relevant BRSAR subnodes
-- [ ] Speed up number entry for Module Editor
+- [X] Speed up number entry for Module Editor
 - [X] Fix "Save As" functionality not working at all
 - [ ] Fix volume settings not being saved between sessions (despite visually showing them as saved)
 - [X] Fix broken "Close All Open Windows" functionality in updater
@@ -221,7 +221,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [ ] Improves PAT0 Generator for Stocks
 - [X] Adds Binary Flags editor type for stage tables
 - [ ] Decreased splash screen size
-- [ ] Section Editor's annotation viewer can now be properly resized
+- [X] Section Editor's annotation viewer can now be properly resized
 - [X] Fixes bug where saving a fighter PCS as a PAC would save it with PCS compression
 - [X] Fixes bug in which Stage Table attribute descriptions could be covered up by the attribute type buttons
 - [X] Fixes bug where documentation releases could not be downloaded if the documentation folder was deleted
@@ -276,10 +276,10 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
  
 ### BrawlCrate v0.15 - (11/10/2018)
 - [X] Now includes option to install updates automatically, displaying a changelog whenever an update is first opened.
-- [ ] Improved editor tools for MSBin/MSG files
-  - [ ] Adding a line now inserts it after the selected line
-  - [ ] Lines can now be moved up and down
-- [ ] "Save As" now uses Ctrl+Shift+S as a shortcut, rather than Ctrl+A
+- [X] Improved editor tools for MSBin/MSG files
+  - [X] Adding a line now inserts it after the selected line
+  - [X] Lines can now be moved up and down
+- [X] "Save As" now uses Ctrl+Shift+S as a shortcut, rather than Ctrl+A
 - [X] Export All now puts BRRES's in subfolders to minimize overwrites (Now works for Smashville, for instance)†
 - [ ] Added option to strip a model down to its bones (useful for skeleton stage creation)
 - [X] Fixed DPI bug when importing PNGs with palettes on certain systems
@@ -295,7 +295,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] Fixes bug in which documentation updates were being downloaded even when the program said it was going to download the actual update
 - [X] Documentation updates now give a success message on completion
 - [X] Improved wording on documentation updater
-- [ ] Deleting an annotation's description now properly clears the annotation
+- [X] Deleting an annotation's description now properly clears the annotation
  
 ### BrawlCrate v0.14 Hotfix 2 - (10/26/2018)
 - [X] Updater now reopens the program after installation
@@ -313,9 +313,9 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] Improved STDT documentation on Spear Pillar
 - [ ] Improved rendering for item spawn zones, including support for single-point item spawns
 - [X] Fixed issue in which the "Delete" button in the collision editor would never activate
-- [ ] Fixed issue where under certain condititions module annotations would not save when they should
+- [X] Fixed issue where under certain condititions module annotations would not save when they should
 - [ ] Fixed issue where if a save was unsuccessful, the program would not allow saving again unless something was changed.
-- [ ] Fixed issue where resizing the section editor window while annotations are shown would not resize the hex view window
+- [X] Fixed issue where resizing the section editor window while annotations are shown would not resize the hex view window
 - [X] Fixed issue in which updates with shorter patch notes would not get properly retrieved by the updater
 - [X] No longer shows "Unable to connect to internet" message on startup if updater fails to connect
  
@@ -332,17 +332,17 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [ ] Settings will now be transferred to newer versions (starting now)
  
 ### BrawlCrate v0.13 Hotfix 2 - (10/18/2018)
-- [ ] Fix display bug for hex viewers on older versions of Windows
-- [ ] Improve byte selection when searching by annotations
+- [X] Fix display bug for hex viewers on older versions of Windows
+- [X] Improve byte selection when searching by annotations
  
 ### BrawlCrate v0.13 Hotfix 1 - (10/18/2018)
-- [ ] Greatly improved save/load of module annotations to use less diskspace
+- [X] Greatly improved save/load of module annotations to use less diskspace
  
 ### BrawlCrate v0.13 - (10/18/2018)
 - [ ] Added "Custom Metal Generator", which allows usage of a custom texture
-- [ ] Added Module Annotation System
-  - [ ] Modules can now be labelled in-editor and saved to or loaded from txt files
-  - [ ] Includes default annotations for STGDONKEY Section[1] and [4], STGDXPSTADIUM Section[4], and STGTARGET Section [4]
+- [X] Added Module Annotation System
+  - [X] Modules can now be labelled in-editor and saved to or loaded from txt files
+  - [X] Includes default annotations for STGDONKEY Section[1] and [4], STGDXPSTADIUM Section[4], and STGTARGET Section [4]
 - [X] Added default STDT documentation for the following vBrawl stages:
   - [X] STGCRAYON
   - [X] STGDOLPIC
@@ -365,7 +365,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
   - [X] STGTENGAN
   - [X] STGVILLAGE
 - [ ] Added JOJI Soundbank Expansion Calculator in-editor for RSAR files
-- [ ] Added 1 and 2 byte edit modes to the Section Editor
+- [X] Added 1 and 2 byte edit modes to the Section Editor
 - [X] Saving Stage Table txt files now goes in /InternalDocumentation/ folder before being placed in their respective subfolders
 - [X] Stage Tables can now be parsed as Colors or in pure hexadecimal
 - [X] Stage Table values that are floats now display buttons to set as +/-Infinity without having to copy/paste
@@ -414,10 +414,10 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [ ] Added support to save ARCs as multi-file stages (STGMARIOPAST, STGMETALGEAR, STGVILLAGE, STGTENGAN)
 - [ ] Add support for GET1 and GNDV editing
 - [ ] Add support for Version and ExtParam editing for BLOC files
-- [ ] REL improvements
-  - [ ] Allow adding relocation commands to all selected words
-  - [ ] Display imported modules for information purposes
-  - [ ] No longer crashes if section[5] contains no valid objects
+- [X] REL improvements
+  - [X] Allow adding relocation commands to all selected words
+  - [X] Display imported modules for information purposes
+  - [X] No longer crashes if section[5] contains no valid objects
   - [X] End buffers for module sections can now be edited (if setting to something that isn't a multiple of 0x4, will warn the user)
 - [ ] Opening a BRSTM now sets the loop preview option to the loop value of the BRSTM
 - [X] Linking a bone to a collision no longer improperly writes to the raw value of collision links
@@ -515,8 +515,8 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [ ] Updated icons for users with dark themes
 - [X] Fixed crash when viewing rel entries when hex viewer is active
 - [X] Fixed glitch in which closing a file in-editor would not remove the file path from the title bar†
-- [ ] Fixed glitch in which returning to the "Find" menu from the Section Editor would not correctly allow you to type in hex values if hex was the last selected option
-- [ ] Fixed crash when pasting hex into find window on the Section Editor
+- [X] Fixed glitch in which returning to the "Find" menu from the Section Editor would not correctly allow you to type in hex values if hex was the last selected option
+- [X] Fixed crash when pasting hex into find window on the Section Editor
  
 ### StageBox v0.8 Hotfix 1 - (7/17/2018)
 - [X] Added compatibility mode setting, as stages with corrupted models would have those models broken immediately on open, or wouldn't open at all, due to the model counter from v0.8
