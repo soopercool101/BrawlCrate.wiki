@@ -697,7 +697,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [ ] Fixed Merge functionality for CHR0 animations
 - [ ] Fixed Merge functionality for MDL0s
 - [ ] Added Merge functionality to Collision Datas
-- [ ] Control+Delete now deletes Collision Objects
+- [X] Control+Delete now deletes Collision Objects
 - [ ] ~~Control+Shift+Delete now deletes Collision Datas to prevent accidental deletion~~ Unnecessary with delete changes
 - [ ] Added Mirror by Scale and Mirror by Position functionality for MDL0 files
 - [ ] Added Mirror collision functionality
@@ -724,8 +724,8 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [ ] ~~Only will open files used for Brawl Stages by default~~ (Unnecessary for new scope of program)
 - [X] SCLA is now recognized as a readable filetype with its own icon†
 - [X] SCLA files are now displayed in-editor as "Stage Collision Attributes [X]", where "X" is the FileIndex†
-- [ ] Can now add new SCLA and STPM files to an ARC
-- [ ] Can now import SCLA, STDT, and STPM files directly into an ARC
+- [X] Can now add new SCLA and STPM files to an ARC
+- [X] Can now import SCLA, STDT, and STPM files directly into an ARC
 - [X] Can now add entries to SCLA files†
 - [X] Can now automatically fill SCLA files†
 - [X] SCLA Entry variables renamed with known values†
