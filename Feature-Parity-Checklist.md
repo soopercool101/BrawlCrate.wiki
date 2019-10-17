@@ -111,7 +111,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [ ] Add uncompressed size listing in bytes for all resource nodes
 - [ ] Import Existing Object for MDL0s moved into Import Asset submenu
 - [ ] Cull Mode is now set to Cull_Inside for new materials
-- [ ] Color Smash import uses new method by default
+- [X] Color Smash import uses new method by default
 - [X] Update documentation to v0.23.0
 - [ ] Material Culling description updated to a more detailed one by Xen
 - [X] Rich Presence DLL now deleted by the updater
@@ -147,7 +147,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [ ] Speed up and improve CHR0 from bone position generation
 - [ ] No longer imports null bones that don't have a skin wrap
 - [ ] Fixes in-game crashes with the metal generation script
-- [ ] Files are now deleted before export to potentially prevent overwriting issues
+- [ ] ~~Files are now deleted before export to potentially prevent overwriting issues~~
 - [ ] Fix crashes when adding animations from the preview window
  
 ### BrawlCrate v0.21 Hotfix 3 - (1/29/2019)
@@ -167,7 +167,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] Fixes issue where creating a new Classic Stage Table would add two (hiding one until reopening)
 - [X] Fixes issue where FCFG/FITC names were pulled from Kirby hat rather than fighter pac
 - [ ] Fixes issue where materials in daes with undefined wrapping and filtering would lose their texture references upon import
-- [ ] Fixes issue where changelog would display separate from main window
+- [X] Fixes issue where changelog would display separate from main window
  
 ### BrawlCrate v0.21 - (1/14/2019)
 - [X] Add support for native Color Smashing of files
@@ -232,15 +232,15 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] Various Canary quality of life improvements
  
 ### BrawlCrate v0.17 Hotfix 2 - (11/25/2018)
-- [ ] Fixes bug in which hex viewing being active would crash the program on BRSTM creation
+- [X] Fixes bug in which hex viewing being active would crash the program on BRSTM creation
  
 ### BrawlCrate v0.17 Hotfix 1 - (11/25/2018)
 - [X] Fixes various issues when opening files with spaces in the directory
-- [ ] Fixes bug in which older versions of Windows would crash when viewing hex
+- [X] Fixes bug in which older versions of Windows would crash when viewing hex
 - [ ] Splash screen no longer shows white pixels around it
  
 ### BrawlCrate v0.17 - (11/24/2018)
-- [ ] BrawlCrate now shows a splash screen while booting
+- [ ] ~~BrawlCrate now shows a splash screen while booting~~ Removed due to faster boot
 - [X] Updater now shows a download progress bar
 - [X] Updater now detects when multiple windows of the same installation are open, and allows the user to close them before updating (or cancel the update)
 - [X] Updater can now receive warnings which when received will force manual input before automatically updating
@@ -250,7 +250,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] OpenTK updated from v1.1.0.0 to v3.0.1.0
 - [X] Octokit updated from v0.5.2.0 to v0.32.0.0
 - [X] Improve general updater speed
-- [ ] Changelog window is now shown at the same time as the main window, rather than before
+- [X] Changelog window is now shown at the same time as the main window, rather than before
 - [ ] Fix bug in which settings from old versions would not upgrade properly when opening a GCT
 - [ ] Fix bug in which an unsuccessful save would prevent the user from saving until more edits are made
 - [X] Fix bug in which env mapping could crash the model viewer
@@ -390,9 +390,9 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
   - [X] Improved CollisionLink rendering (now will only render each one once and will render all sides)
   - [X] Control+Delete now deletes the currently selected CollisionObject, and deleting a CollisionObject now selects the next one.
   - [X] Fixed bug in which opening the collision editors before previewing the models would not properly move bone-mapped collision objects
-  - [ ] NaN inputs are no longer allowed in the non-advanced collision editor
+  - [X] NaN inputs are no longer allowed in the non-advanced collision editor
   - [X] Right clicking in the collision objects sidebar when there are no selected objects no longer shows irrelevant functions
-  - [ ] Advanced collision editor has been redone as a derived class from the default one, which lowers filesize and ensures both implementations more closely match
+  - [X] Advanced collision editor has been redone as a derived class from the default one, which lowers filesize and ensures both implementations more closely match
 - [X] Improved Stage Parameter parsing
   - [X] Value42 -> OlimarFinalCamAngle
   - [X] Value43 -> IceClimbersFinalPosX
@@ -405,13 +405,13 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [ ] InfoIndex for RSAR is now parsed as hex rather than decimal
 - [ ] Languages which use "," as a decimal separator can now properly edit vectors and matrices
 - [ ] Mass material edits no longer crash when used on models with no materials
-- [ ] Setting to import PNGs with Palettes is now on by default (this allows for Color Smash)
+- [ ] ~~Setting to import PNGs with Palettes is now on by default (this allows for Color Smash)~~
 - [X] STDT will now properly autodetect values of +/-Infinity as floats
 - [ ] Fixed bug in which rendering a gif would always change the loop preview for the animation to off
 
 ### BrawlCrate v0.11 - (9/18/2018)
 - [ ] Added support to generate a PAT0 by right clicking a texture in "name.#" format
-- [ ] Added support to save ARCs as multi-file stages (STGMARIOPAST, STGMETALGEAR, STGVILLAGE, STGTENGAN)
+- [X] Added support to save ARCs as multi-file stages (STGMARIOPAST, STGMETALGEAR, STGVILLAGE, STGTENGAN)
 - [ ] Add support for GET1 and GNDV editing
 - [ ] Add support for Version and ExtParam editing for BLOC files
 - [X] REL improvements
@@ -419,7 +419,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
   - [X] Display imported modules for information purposes
   - [X] No longer crashes if section[5] contains no valid objects
   - [X] End buffers for module sections can now be edited (if setting to something that isn't a multiple of 0x4, will warn the user)
-- [ ] Opening a BRSTM now sets the loop preview option to the loop value of the BRSTM
+- [X] Opening a BRSTM now sets the loop preview option to the loop value of the BRSTM
 - [X] Linking a bone to a collision no longer improperly writes to the raw value of collision links
 - [X] Linking or unlinking a bone to/from a collision now properly updates the collision viewer window
 - [X] Merge, Split, and Flip buttons on the collision editor now properly mark the collision node as in need of saving
@@ -437,7 +437,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] Updated name and iconography (StageBox -> BrawlCrate)
 - [X] Fix instabilities with model counters
 - [ ] Added automatic generation of SpyCloak materials for characters
-- [ ] Loop Previewing now defaults to what the selected animation's loop value is
+- [X] Loop Previewing now defaults to what the selected animation's loop value is
 - [X] Restored BoneFlag editing from BrawlBox v0.67b
 - [ ] Added basic sorting functionality to folders (note, simple alphabetical sort. Need to come up with a better algorithm that works with multiple digit numbers)
 - [ ] Added easy imports of commonly used files from https://github.com/soopercool101/BrawlCommonFiles/
@@ -512,7 +512,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
     - [ ] Parsed path index
 - [X] Interpolition reverted to BrawlBox v0.71, where it correctly maintains some animation quirks present in game that don't appear in-editor for newer versions
 - [X] Added support for adding new entries to the Classic Stage Table
-- [ ] Updated icons for users with dark themes
+- [X] Updated icons for users with dark themes
 - [X] Fixed crash when viewing rel entries when hex viewer is active
 - [X] Fixed glitch in which closing a file in-editor would not remove the file path from the title bar†
 - [X] Fixed glitch in which returning to the "Find" menu from the Section Editor would not correctly allow you to type in hex values if hex was the last selected option
@@ -577,7 +577,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] "Show Property Box" setting is now on by default
 - [ ] ~~REL Section Editor now properly uses StageBox icon instead of BrawlBox~~ (StageBox iconography is depreciated)
 - [X] Updated all audio handling to BrawlBox's latest version†
-- [ ] "Export All" for ARCs now correctly asks how to export textures if there are textures in BRRESs in the ARC
+- [X] "Export All" for ARCs now correctly asks how to export textures if there are textures in BRRESs in the ARC
 - [ ] "Export All" no longer exports palette files unless ".tex0" is selected for the texture output
 - [X] Updater now pulls the description from the GitHub release
  
@@ -643,23 +643,23 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
  
 ### StageBox v0.4 - (5/10/2018)
 - [ ] Shows boundaries, spawns/respawns, and item spawn zones by default when viewing ARC files
-- [ ] Restore, Replace, and Delete now become properly disabled for SCLA and STPM files
-- [ ] Merge option for collisions moved to a more standard location to match "Edit" functionality on MDL0 or CHR0
+- [X] Restore, Replace, and Delete now become properly disabled for SCLA and STPM files
+- [X] Merge option for collisions moved to a more standard location to match "Edit" functionality on MDL0 or CHR0
 - [ ] ~~Bones can now be viewed during animations if the Bone option is checked~~ (Was already a setting that I missed at the time)
 - [X] Renamed some collision materials to make usage clearer†
   - [X] "Ice" -> "Slippery"
   - [X] "Ice2" -> "SubspaceIce"
   - [X] "Crash2" -> "Hazard2SSEOnly"
   - [X] "Crash3" -> "Hazard3SSEOnly"
-- [ ] Coll files are now deleted with "Control+Delete" again. Collision Objects now use "Shift+Delete"
-- [ ] Added "Advanced Collision Editor"
-  - [ ] Support for four new theoretical collision flags
-  - [ ] Support for flagging collision planes as multiple collision types
+- [X] Coll files are now deleted with "Control+Delete" again. ~~Collision Objects now use "Shift+Delete"~~
+- [X] Added "Advanced Collision Editor"
+  - [X] Support for four new theoretical collision flags
+  - [X] Support for flagging collision planes as multiple collision types
  
 ### StageBox v0.3 Hotfix 1 - (5/3/2018)
 - [ ] Added "Auto-Name Objects" functionality to MDL0 Objects
 - [ ] ~~Added Stage Expansion stages to the stage list, allowing them to be chosen for Event Matches/Classic Mode~~ (Redundant with custom list functionality)
-- [ ] Fixed previewing when opening MDL0 files directly
+- [X] Fixed previewing when opening MDL0 files directly
 - [X] Fixed exporting of SRT0 entries not saving properly
 - [X] Fixed SCLAs marking themselves as needing saving whenever they were initialized
 - [X] StageBox is now built as a 32-bit program (matching BrawlBox)
@@ -667,17 +667,17 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 ### StageBox v0.3 - (4/26/2018)
 - [X] Fixed glitch in which attempting to encode a texture as CI4 or CI8 from a 64 bit operating system would crash the program†
 - [X] Fixed glitch in which incorrect Right-Click menu options were being disabled for Collisions, SCLAs, and MDL0s
-- [ ] Added "New" functionality for the following formats
-  - [ ] STDT
-  - [ ] TBCL
-  - [ ] TBGC
-  - [ ] TBGD
-  - [ ] TBGM
-  - [ ] TBLV
-  - [ ] TBRM
-  - [ ] TBST
-- [ ] Added "Import" functionality for Coll files
-- [ ] MDL0 Materials, Shaders, and Bones now import/export with file extensions
+- [X] Added "New" functionality for the following formats
+  - [X] STDT
+  - [X] TBCL
+  - [X] TBGC
+  - [X] TBGD
+  - [X] TBGM
+  - [X] TBLV
+  - [X] TBRM
+  - [X] TBST
+- [X] Added "Import" functionality for Coll files
+- [X] MDL0 Materials, Shaders, ~~and Bones~~ now import/export with file extensions
 - [ ] Added "Repeat", "Reverse", and "Reverse to Loop" functionality to CHR0 animations
 - [X] Edited BrawlBox updater to work with StageBox
  
@@ -696,7 +696,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [ ] Added auto-generate keyframes from bones functionality to CHR0 animations
 - [ ] Fixed Merge functionality for CHR0 animations
 - [ ] Fixed Merge functionality for MDL0s
-- [ ] Added Merge functionality to Collision Datas
+- [X] Added Merge functionality to Collision Datas
 - [X] Control+Delete now deletes Collision Objects
 - [ ] ~~Control+Shift+Delete now deletes Collision Datas to prevent accidental deletion~~ Unnecessary with delete changes
 - [ ] Added Mirror by Scale and Mirror by Position functionality for MDL0 files
