@@ -237,7 +237,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 ### BrawlCrate v0.17 Hotfix 1 - (11/25/2018)
 - [X] Fixes various issues when opening files with spaces in the directory
 - [X] Fixes bug in which older versions of Windows would crash when viewing hex
-- [ ] Splash screen no longer shows white pixels around it
+- [ ] ~~Splash screen no longer shows white pixels around it~~
  
 ### BrawlCrate v0.17 - (11/24/2018)
 - [ ] ~~BrawlCrate now shows a splash screen while booting~~ Removed due to faster boot
@@ -431,7 +431,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [ ] Added "Replace Camera" option to STPM files
 - [X] Fixed issue in which "Disable Bones on Play" could not be enabled from the Model Viewer Settings†
 - [ ] Fixed issue in which stock textures would sometimes not sort properly
-- [ ] Fixed issue in which the "Sort" implementation for BRESGroups would create a hidden duplicated BRESGroup (visible when saving and reopening)
+- [X] Fixed issue in which the "Sort" implementation for BRESGroups would create a hidden duplicated BRESGroup (visible when saving and reopening)
  
 ### BrawlCrate v0.10 - (8/30/2018)
 - [X] Updated name and iconography (StageBox -> BrawlCrate)
@@ -439,7 +439,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [ ] Added automatic generation of SpyCloak materials for characters
 - [X] Loop Previewing now defaults to what the selected animation's loop value is
 - [X] Restored BoneFlag editing from BrawlBox v0.67b
-- [ ] Added basic sorting functionality to folders (note, simple alphabetical sort. Need to come up with a better algorithm that works with multiple digit numbers)
+- [X] Added basic sorting functionality to folders (note, simple alphabetical sort. Need to come up with a better algorithm that works with multiple digit numbers)
 - [ ] Added easy imports of commonly used files from https://github.com/soopercool101/BrawlCommonFiles/
   - [ ] Static Model
   - [ ] Stage Shadow Texture
@@ -536,13 +536,13 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [ ] Model viewer now defaults to a black background on stages
 - [X] ARC and BRRES files now show a total for models, facepoints, vertices, triangles, and nodes within them
 - [X] Added error handling on regular collision editor to only allow ledges where they make sense
-- [ ] Splitting a collision plane with a new point properly maintains the collision's properties for both sides
+- [X] Splitting a collision plane with a new point properly maintains the collision's properties for both sides
 - [X] Improved updater's showing of the description to be more natural
 - [X] Improved Hex Viewer stability
 - [X] Rotating collisions are no longer oriented automatically when changing collision type in the regular editor
 - [X] Added "Flip" option to collision editor to easily change which way collisions are facing
 - [ ] The player spawn overlay now correctly draws as green when on the edge of a floor (fixes spawns appearing invalid on stages like Battlefield)
-- [ ] Compression window now no longer shows the cancel button (was greyed out anyway)
+- [X] Compression window now no longer shows the cancel button (was greyed out anyway)
 - [X] Backported Texture Matrices handling from the dev build of BrawlBox†
 - [X] Backported Common2 editing functionality from the dev build of BrawlBox†
  
@@ -628,8 +628,8 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] Renamed some more collision materials:†
   - [X] "Unknown1" -> "UnknownDustless"
   - [X] "Unknown2" -> "Unknown0x19"
-- [ ] Added support for CollEx (Collision Expansion) in the Advanced Collision Editor
-  - [ ] Allows usage of "CollEx32" through "CollEx255". CollEx material names are based on their IDs in decimal.
+- [X] Added support for CollEx (Collision Expansion) in the Advanced Collision Editor
+  - [X] Allows usage of "CollEx32" through "CollEx255". CollEx material names are based on their IDs in decimal.
 - [ ] Added support to generate new expanded SCLA files for CollEx compatibility
 - [ ] Added support to Fill (Expanded) on existing SCLA files for CollEx compatibility
 - [X] Fill and Fill (Expanded) for SCLA now place missing subentries at their proper spot†
@@ -657,7 +657,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
   - [X] Support for flagging collision planes as multiple collision types
  
 ### StageBox v0.3 Hotfix 1 - (5/3/2018)
-- [ ] Added "Auto-Name Objects" functionality to MDL0 Objects
+- [X] Added "Auto-Name Objects" functionality to MDL0 Objects
 - [ ] ~~Added Stage Expansion stages to the stage list, allowing them to be chosen for Event Matches/Classic Mode~~ (Redundant with custom list functionality)
 - [X] Fixed previewing when opening MDL0 files directly
 - [X] Fixed exporting of SRT0 entries not saving properly
