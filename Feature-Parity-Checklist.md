@@ -694,7 +694,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
   - [X] Pokémon Trainer
   - [X] Unknown (Used in the SSE)
 - [ ] Added auto-generate keyframes from bones functionality to CHR0 animations
-- [ ] Fixed Merge functionality for CHR0 animations
+- [X] Fixed Merge functionality for CHR0 animations
 - [ ] Fixed Merge functionality for MDL0s
 - [X] Added Merge functionality to Collision Datas
 - [X] Control+Delete now deletes Collision Objects
