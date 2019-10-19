@@ -678,7 +678,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
   - [X] TBST
 - [X] Added "Import" functionality for Coll files
 - [X] MDL0 Materials, Shaders, ~~and Bones~~ now import/export with file extensions
-- [ ] Added "Repeat", "Reverse", and "Reverse to Loop" functionality to CHR0 animations
+- [X] Added "Repeat", "Reverse", and "Reverse to Loop" functionality to CHR0 animations
 - [X] Edited BrawlBox updater to work with StageBox
  
 ### StageBox v0.2 - (4/21/2018)
