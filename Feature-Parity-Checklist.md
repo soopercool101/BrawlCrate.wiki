@@ -403,7 +403,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
   - [X] Value48 -> PitFinalPalutenaScale
 - [X] Can no longer delete nodes using Control+Delete when the main window is not active
 - [ ] InfoIndex for RSAR is now parsed as hex rather than decimal
-- [ ] Languages which use "," as a decimal separator can now properly edit vectors and matrices
+- [X] Languages which use "," as a decimal separator can now properly edit vectors and matrices
 - [ ] Mass material edits no longer crash when used on models with no materials
 - [ ] ~~Setting to import PNGs with Palettes is now on by default (this allows for Color Smash)~~
 - [X] STDT will now properly autodetect values of +/-Infinity as floats
