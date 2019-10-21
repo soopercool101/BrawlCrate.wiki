@@ -39,13 +39,13 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 ### BrawlCrate v0.25c - (5/3/2019)
 - [ ] Spawns and Respawns now render the spawn number on top of them
 - [X] Rich presence now shows the BrawlCrate program title on the tooltip
-- [ ] Add auto-name materials option for MDL0
-- [ ] Add sort materials option for MDL0
+- [X] Add auto-name materials option for MDL0
+- [X] Add sort materials option for MDL0
 - [ ] Add more detailed information to the about form
 - [X] Add setting to change the max number of recent files to track
 - [X] Canary now uses AppVeyor deployment
 - [ ] ~~Outdated unedited fighter lists now automatically rebuild~~ (Unnecessary, they should be updated by now)
-- [ ] PAT0 now properly shows SharedTEX0s in the preview
+- [X] PAT0 now properly shows SharedTEX0s in the preview
 - [ ] Fix crash when importing Indexed8 pngs which do not have valid palettes
 - [ ] Fix crashes when previewing a MDL0 Object that has been recently edited
 - [ ] Fix bug where importing a DAE could instantiate bones with NaN transform values
