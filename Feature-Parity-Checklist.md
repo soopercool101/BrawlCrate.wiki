@@ -171,7 +171,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
  
 ### BrawlCrate v0.21 - (1/14/2019)
 - [X] Add support for native Color Smashing of files
-  - [ ] Color Smashing can now be properly reverted
+  - [X] Color Smashing can now be properly reverted
 - [ ] Added support for BrawlEx 50CC
   - [X] Improved support for CSSC
 - [X] (Re)Add compatibility mode which prevents breaking for older models
@@ -210,7 +210,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [ ] Display IDs for all relevant BRSAR subnodes
 - [X] Speed up number entry for Module Editor
 - [X] Fix "Save As" functionality not working at all
-- [ ] Fix volume settings not being saved between sessions (despite visually showing them as saved)
+- [X] Fix volume settings not being saved between sessions (despite visually showing them as saved)
 - [X] Fix broken "Close All Open Windows" functionality in updater
  
 ### BrawlCrate v0.18 - (12/10/2018)
