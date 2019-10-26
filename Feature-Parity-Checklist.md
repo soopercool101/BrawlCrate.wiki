@@ -378,7 +378,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [ ] PAT0 animation preview now checks the preview loop contextually
 - [ ] Inputting a single number into a Vector will now fill all values for the vector with the inputted value
 - [ ] Contextual loop checking is now a setting in the model viewer settings
-- [ ] Added toggle (5 key) to turn on/off all overlays in the model viewer
+- [X] Added toggle (5 key) to turn on/off all overlays in the model viewer
 - [ ] Export all now asks for Model format if there are any models
 - [X] Collision Editor improvements
   - [X] Collision planes which are not interactable by characters are now rendered as more transparent than those which are
@@ -541,7 +541,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] Improved Hex Viewer stability
 - [X] Rotating collisions are no longer oriented automatically when changing collision type in the regular editor
 - [X] Added "Flip" option to collision editor to easily change which way collisions are facing
-- [ ] The player spawn overlay now correctly draws as green when on the edge of a floor (fixes spawns appearing invalid on stages like Battlefield)
+- [X] The player spawn overlay now correctly draws as green when on the edge of a floor (fixes spawns appearing invalid on stages like Battlefield)
 - [X] Compression window now no longer shows the cancel button (was greyed out anyway)
 - [X] Backported Texture Matrices handling from the dev build of BrawlBox†
 - [X] Backported Common2 editing functionality from the dev build of BrawlBox†
@@ -642,7 +642,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] "Unknown Flag 2" now listed as "Rotating" and is moved to where the other unknown flag was on the regular previewer
  
 ### StageBox v0.4 - (5/10/2018)
-- [ ] Shows boundaries, spawns/respawns, and item spawn zones by default when viewing ARC files
+- [X] Shows boundaries, spawns/respawns, and item spawn zones by default when viewing ARC files
 - [X] Restore, Replace, and Delete now become properly disabled for SCLA and STPM files
 - [X] Merge option for collisions moved to a more standard location to match "Edit" functionality on MDL0 or CHR0
 - [ ] ~~Bones can now be viewed during animations if the Bone option is checked~~ (Was already a setting that I missed at the time)
