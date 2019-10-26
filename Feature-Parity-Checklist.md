@@ -706,7 +706,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] SCLANode->Unknown1 now parsed as "CreatesDust"†
 - [X] SCLANode generation's default values now based on those of Unknown2†
 - [X] Automatic compressor no longer compresses empty files
-- [X] Texture importing no longer will default to CI4 or CI8†
+- [ ] ~~Texture importing no longer will default to CI4 or CI8~~ Used to fix a bug which is no longer present
  
 ### StageBox v0.1 Beta Hotfix 1 - (4/8/2018)
 - [X] ExtendedLZ77 autocompressor now works correctly on release builds
