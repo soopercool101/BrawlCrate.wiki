@@ -371,7 +371,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] Stage Table values that are floats now display buttons to set as +/-Infinity without having to copy/paste
 - [X] Improved Stage Table auto-detection
 - [X] Improved Stage Table description format to allow for multi-line descriptions
-- [ ] Allow clicking of links from Stage Table descriptions
+- [X] Allow clicking of links from Stage Table descriptions
 
 ### BrawlCrate v0.12 - (10/2/2018)
 - [ ] Added support to offset a particular frame on a PAT0, moving frames after it
@@ -412,8 +412,8 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 ### BrawlCrate v0.11 - (9/18/2018)
 - [ ] Added support to generate a PAT0 by right clicking a texture in "name.#" format
 - [X] Added support to save ARCs as multi-file stages (STGMARIOPAST, STGMETALGEAR, STGVILLAGE, STGTENGAN)
-- [ ] Add support for GET1 and GNDV editing
-- [ ] Add support for Version and ExtParam editing for BLOC files
+- [X] Add support for GET1 and GNDV editing
+- [X] Add support for Version and ExtParam editing for BLOC files
 - [X] REL improvements
   - [X] Allow adding relocation commands to all selected words
   - [X] Display imported modules for information purposes
@@ -462,7 +462,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
     - [ ] Sky Sanctuary Zone
 - [X] Event Match fighter nodes now properly update name when fighter ID is changed
 - [X] Classic Mode fighter nodes now initialize to "none" when using ID 0xFF
-- [ ] Additional GEG1 parsing (AdditionalHP and StartingAction)
+- [X] Additional GEG1 parsing (AdditionalHP and StartingAction)
 - [X] Fixed bug in which importing a png texture would resize the UI improperly on select systems
 - [X] Fixed bug in which .tga files would not import correctly unless they had the case-sensitive ".tga" suffix
  
@@ -472,11 +472,11 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 ### StageBox v0.9 Hotfix 2 - (8/16/2018)
 - [ ] Fixed bug in which PAT0 nodes would not function properly when an ARC is opened
 - [X] Fixed saving of Common2MiscDataNodes to match Brawl's implementation
-- [ ] Added parsing for GIB2 (Item Boxes) nodes in SSE files
-- [ ] Improved parsing for GEG1 nodes
-  - [ ] "DifficultyID" renamed to "SpawnID"
-  - [ ] "Flag0x0D" parsed as "Connected Enemy ID"
-- [ ] Added icons for the following SSE files: GCAM, GIB2, GITM
+- [X] Added parsing for GIB2 (Item Boxes) nodes in SSE files
+- [X] Improved parsing for GEG1 nodes
+  - [X] "DifficultyID" renamed to "SpawnID"
+  - [X] "Flag0x0D" parsed as "Connected Enemy ID"
+- [X] Added icons for the following SSE files: GCAM, GIB2, GITM
  
 ### StageBox v0.9 Hotfix 1 - (8/10/2018)
 - [X] Fixed bug in which opening files directly (open the editor by using open with on a file) would cause a new customlists folder to be generated in the location of the file itself
