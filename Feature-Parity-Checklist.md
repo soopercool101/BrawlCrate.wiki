@@ -404,7 +404,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] Can no longer delete nodes using Control+Delete when the main window is not active
 - [ ] InfoIndex for RSAR is now parsed as hex rather than decimal
 - [X] Languages which use "," as a decimal separator can now properly edit vectors and matrices
-- [ ] Mass material edits no longer crash when used on models with no materials
+- [X] Mass material edits no longer crash when used on models with no materials
 - [ ] ~~Setting to import PNGs with Palettes is now on by default (this allows for Color Smash)~~
 - [X] STDT will now properly autodetect values of +/-Infinity as floats
 - [ ] Fixed bug in which rendering a gif would always change the loop preview for the animation to off
@@ -436,7 +436,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 ### BrawlCrate v0.10 - (8/30/2018)
 - [X] Updated name and iconography (StageBox -> BrawlCrate)
 - [X] Fix instabilities with model counters
-- [ ] Added automatic generation of SpyCloak materials for characters
+- [X] Added automatic generation of SpyCloak materials for characters
 - [X] Loop Previewing now defaults to what the selected animation's loop value is
 - [X] Restored BoneFlag editing from BrawlBox v0.67b
 - [X] Added basic sorting functionality to folders (note, simple alphabetical sort. Need to come up with a better algorithm that works with multiple digit numbers)
@@ -470,7 +470,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] Fixed bug in which v0.9 Hotfix 2 would crash on 32-bit systems
  
 ### StageBox v0.9 Hotfix 2 - (8/16/2018)
-- [ ] Fixed bug in which PAT0 nodes would not function properly when an ARC is opened
+- [X] Fixed bug in which PAT0 nodes would not function properly when an ARC is opened
 - [X] Fixed saving of Common2MiscDataNodes to match Brawl's implementation
 - [X] Added parsing for GIB2 (Item Boxes) nodes in SSE files
 - [X] Improved parsing for GEG1 nodes
@@ -583,7 +583,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
  
 ### StageBox v0.6 - (5/26/2018)
 - [ ] ~~Issue reporter functionality restored. Sends issues to https://github.com/StageBoxBrawl/StageBoxIssues/issues~~ (Repo has been changed to match the new name)
-- [ ] Adds right-click menu functionality to automatically convert a given MDL0 into a stage shadow model
+- [X] Adds right-click menu functionality to automatically convert a given MDL0 into a stage shadow model
 - [X] Automatic file compressor now works if the parent ARC's name begins with "stg" or "Stg", along with the original "STG"
 - [X] BrawlBox improvements ported in from main branch†
   - [X] RSTM Updates
@@ -630,8 +630,8 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
   - [X] "Unknown2" -> "Unknown0x19"
 - [X] Added support for CollEx (Collision Expansion) in the Advanced Collision Editor
   - [X] Allows usage of "CollEx32" through "CollEx255". CollEx material names are based on their IDs in decimal.
-- [ ] Added support to generate new expanded SCLA files for CollEx compatibility
-- [ ] Added support to Fill (Expanded) on existing SCLA files for CollEx compatibility
+- [ ] ~~Added support to generate new expanded SCLA files for CollEx compatibility~~ Unimportant. BrawlAPI can do this if for whatever reason users want to. Otherwise it's best to simply add collisions you use.
+- [ ] ~~Added support to Fill (Expanded) on existing SCLA files for CollEx compatibility~~
 - [X] Fill and Fill (Expanded) for SCLA now place missing subentries at their proper spot†
  
 ### StageBox v0.4 Hotfix 2 - (5/12/2018)
