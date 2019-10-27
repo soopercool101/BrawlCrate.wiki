@@ -493,23 +493,23 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
     - [X] Improved parsing of Fighter Name compared to BrawlEx Config Utility to ensure that files conform to the style guide of the original files
   - [X] RSTC (Roster Config)
   - [X] SLTC (Slot Config)
-- [ ] More Subspace Emissary BLOC parsing
-  - [ ] GDOR (Subspace Door)
-    - [ ] Updated variables with current knowledge
-  - [ ] GDBF (Factory Door)
-    - [ ] Parsed and made editable and addable to BLOCs (Same basic format as GDOR)
-  - [ ] GWAT (Swimmable Water)
-    - [ ] Parsed and made editable and addable to BLOCs
-  - [ ] GSND (Sound Effects)
-    - [ ] Fixed bugs with adding entries to a new GSND
-  - [ ] GEG1 (Enemy Spawns)
-    - [ ] Parsed more variables and made them addable to BLOCs
-  - [ ] GCAM (Animated Camera)
-    - [ ] Parsed and made editable and addable to BLOCs
-  - [ ] GITM (Fighter Trophy)
-    - [ ] Parsed and made it editable and addable to BLOCs
-  - [ ] GMOV (Movable Ground)
-    - [ ] Parsed path index
+- [X] More Subspace Emissary BLOC parsing
+  - [X] GDOR (Subspace Door)
+    - [X] Updated variables with current knowledge
+  - [X] GDBF (Factory Door)
+    - [X] Parsed and made editable and addable to BLOCs (Same basic format as GDOR)
+  - [X] GWAT (Swimmable Water)
+    - [X] Parsed and made editable and addable to BLOCs
+  - [X] GSND (Sound Effects)
+    - [X] Fixed bugs with adding entries to a new GSND
+  - [X] GEG1 (Enemy Spawns)
+    - [X] Parsed more variables and made them addable to BLOCs
+  - [X] GCAM (Animated Camera)
+    - [X] Parsed and made editable and addable to BLOCs
+  - [X] GITM (Fighter Trophy)
+    - [X] Parsed and made it editable and addable to BLOCs
+  - [X] GMOV (Movable Ground)
+    - [X] Parsed path index
 - [X] Interpolition reverted to BrawlBox v0.71, where it correctly maintains some animation quirks present in game that don't appear in-editor for newer versions
 - [X] Added support for adding new entries to the Classic Stage Table
 - [X] Updated icons for users with dark themes
@@ -571,8 +571,8 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
   - [X] "Value23" -> "CameraLeft"
   - [X] "Value59" -> "EchoMultiplier"
 - [ ] Fixed issue where if the ModelViewer glitched out during vertex editing, the program would crash (now just deselects vertices)
-- [ ] Added initial parsing/editing/saving for GEG1 files in Subspace. Allows editing of which and how many enemies spawn
-- [ ] Added very basic parsing/editing/saving for GFG1 files in Subspace (not too much is known for these files, so the current descriptions may not be perfect)
+- [X] Added initial parsing/editing/saving for GEG1 files in Subspace. Allows editing of which and how many enemies spawn
+- [X] Added very basic parsing/editing/saving for GFG1 files in Subspace (not too much is known for these files, so the current descriptions may not be perfect)
 - [X] Added new setting to show a hex view of files without previews (off by default)
 - [X] "Show Property Box" setting is now on by default
 - [ ] ~~REL Section Editor now properly uses StageBox icon instead of BrawlBox~~ (StageBox iconography is depreciated)
