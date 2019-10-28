@@ -179,7 +179,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] Adds setting to auto-play audio nodes
 - [ ] Interpolation Editor now saves selected type when scrolling between nodes
 - [ ] Dragging in an image to replace a TEX0 now shows the texture conversion options
-- [ ] Re-encoding a TEX0 in a way that makes it no longer use a palette now deletes unused palettes
+- [X] Re-encoding a TEX0 in a way that makes it no longer use a palette now deletes unused palettes
 - [ ] Updated license information
 - [ ] Various 50CC fixes
 - [X] Fix issue where certain modules could not be opened
@@ -423,14 +423,14 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] Linking a bone to a collision no longer improperly writes to the raw value of collision links
 - [X] Linking or unlinking a bone to/from a collision now properly updates the collision viewer window
 - [X] Merge, Split, and Flip buttons on the collision editor now properly mark the collision node as in need of saving
-- [ ] Deleting a TEX0 now prompts you to choose whether you'd like to delete the associated PLT0 if one exists
+- [X] Deleting a TEX0 now prompts you to choose whether you'd like to delete the associated PLT0 if one exists
 - [ ] ~~Fixed bug in which the "Import PNGs with Palettes" setting does not set properly in the settings~~ Setting removed
 - [X] Removed MRGC save option from ARCs (was not set up to do anything at all)
  
 ### BrawlCrate v0.10 Hotfix 1 - (9/9/2018)
-- [ ] Added "Replace Camera" option to STPM files
+- [X] Added "Replace Camera" option to STPM files
 - [X] Fixed issue in which "Disable Bones on Play" could not be enabled from the Model Viewer Settings†
-- [ ] Fixed issue in which stock textures would sometimes not sort properly
+- [ ] ~~Fixed issue in which stock textures would sometimes not sort properly~~ This algorithm never really worked properly
 - [X] Fixed issue in which the "Sort" implementation for BRESGroups would create a hidden duplicated BRESGroup (visible when saving and reopening)
  
 ### BrawlCrate v0.10 - (8/30/2018)
@@ -440,10 +440,10 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] Loop Previewing now defaults to what the selected animation's loop value is
 - [X] Restored BoneFlag editing from BrawlBox v0.67b
 - [X] Added basic sorting functionality to folders (note, simple alphabetical sort. Need to come up with a better algorithm that works with multiple digit numbers)
-- [ ] Added easy imports of commonly used files from https://github.com/soopercool101/BrawlCommonFiles/
-  - [ ] Static Model
-  - [ ] Stage Shadow Texture
-  - [ ] SpyCloak Textures
+- [ ] ~~Added easy imports of commonly used files from https://github.com/soopercool101/BrawlCommonFiles/~~ No longer uses the internet
+  - [X] Static Model
+  - [X] Stage Shadow Texture
+  - [X] SpyCloak Textures
 - [ ] Added 1:1 stage template imports from https://github.com/soopercool101/Stage-Templates-1to1s/
   - [ ] Project M 3.6
     - [ ] Battlefield
