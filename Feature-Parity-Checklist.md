@@ -37,7 +37,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [ ] Improve text updating for entry names
 
 ### BrawlCrate v0.25c - (5/3/2019)
-- [ ] Spawns and Respawns now render the spawn number on top of them
+- [X] Spawns and Respawns now render the spawn number on top of them
 - [X] Rich presence now shows the BrawlCrate program title on the tooltip
 - [X] Add auto-name materials option for MDL0
 - [X] Add sort materials option for MDL0
@@ -87,7 +87,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 ### BrawlCrate v0.24 - (3/21/2019)
 - [X] ArcEntry Groups are now reflected in the node name for all automatically named ArcEntries
 - [X] Redirect Nodes now redirect to a specific node, rather than a static index (helps prevent Redirect corruption)
-- [ ] Add ability to add new Redirect Nodes to an ARC
+- [X] Add ability to add new Redirect Nodes to an ARC
 - [X] Redirect Nodes are given better names to more properly show what they do
 - [X] Texture renderer updated to be more Brawl accurate
   - [X] Textures are now loaded locally from the containing ARC
@@ -193,7 +193,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
   - [ ] Right click a stock texture in Info.pac to convert between the two systems
  
 ### BrawlCrate v0.19 Hotfix 1 - (12/27/2018)
-- [ ] Fix issue where InfoIndex editing for BRSAR entries only worked up to 255 (0x000000FF) 
+- [X] Fix issue where InfoIndex editing for BRSAR entries only worked up to 255 (0x000000FF) 
 - [X] Improve branch-switching functionality for Canary (blocking infinite branch-switching issue)
  
 ### BrawlCrate v0.19 - (12/25/2018)
@@ -252,7 +252,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] Improve general updater speed
 - [X] Changelog window is now shown at the same time as the main window, rather than before
 - [ ] Fix bug in which settings from old versions would not upgrade properly when opening a GCT
-- [ ] Fix bug in which an unsuccessful save would prevent the user from saving until more edits are made
+- [X] Fix bug in which an unsuccessful save would prevent the user from saving until more edits are made
 - [X] Fix bug in which env mapping could crash the model viewer
 - [X] Fix bug in which "No Updates Found" message would not show when manually checking for updates
 - [X] Fix bug in which updater would somewhat regularly encounter GitHub's API call limits
@@ -311,10 +311,10 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] Added support for receiving documentation updates (can be turned off in the settings)
 - [X] Added Big Blue STDT documentation
 - [X] Improved STDT documentation on Spear Pillar
-- [ ] Improved rendering for item spawn zones, including support for single-point item spawns
+- [X] Improved rendering for item spawn zones, including support for single-point item spawns
 - [X] Fixed issue in which the "Delete" button in the collision editor would never activate
 - [X] Fixed issue where under certain condititions module annotations would not save when they should
-- [ ] Fixed issue where if a save was unsuccessful, the program would not allow saving again unless something was changed.
+- [X] Fixed issue where if a save was unsuccessful, the program would not allow saving again unless something was changed.
 - [X] Fixed issue where resizing the section editor window while annotations are shown would not resize the hex view window
 - [X] Fixed issue in which updates with shorter patch notes would not get properly retrieved by the updater
 - [X] No longer shows "Unable to connect to internet" message on startup if updater fails to connect
@@ -339,7 +339,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] Greatly improved save/load of module annotations to use less diskspace
  
 ### BrawlCrate v0.13 - (10/18/2018)
-- [ ] Added "Custom Metal Generator", which allows usage of a custom texture
+- [ ] ~~Added "Custom Metal Generator", which allows usage of a custom texture~~ Depreciated in favor of AutoMetal functionality
 - [X] Added Module Annotation System
   - [X] Modules can now be labelled in-editor and saved to or loaded from txt files
   - [X] Includes default annotations for STGDONKEY Section[1] and [4], STGDXPSTADIUM Section[4], and STGTARGET Section [4]
@@ -364,7 +364,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
   - [X] STGSTADIUM
   - [X] STGTENGAN
   - [X] STGVILLAGE
-- [ ] Added JOJI Soundbank Expansion Calculator in-editor for RSAR files
+- [X] Added JOJI Soundbank Expansion Calculator in-editor for RSAR files
 - [X] Added 1 and 2 byte edit modes to the Section Editor
 - [X] Saving Stage Table txt files now goes in /InternalDocumentation/ folder before being placed in their respective subfolders
 - [X] Stage Tables can now be parsed as Colors or in pure hexadecimal
@@ -402,12 +402,12 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
   - [X] Value47 -> IceClimbersFinalScaleY
   - [X] Value48 -> PitFinalPalutenaScale
 - [X] Can no longer delete nodes using Control+Delete when the main window is not active
-- [ ] InfoIndex for RSAR is now parsed as hex rather than decimal
+- [X] InfoIndex for RSAR is now parsed as hex rather than decimal
 - [X] Languages which use "," as a decimal separator can now properly edit vectors and matrices
 - [X] Mass material edits no longer crash when used on models with no materials
 - [ ] ~~Setting to import PNGs with Palettes is now on by default (this allows for Color Smash)~~
 - [X] STDT will now properly autodetect values of +/-Infinity as floats
-- [ ] Fixed bug in which rendering a gif would always change the loop preview for the animation to off
+- [X] Fixed bug in which rendering a gif would always change the loop preview for the animation to off
 
 ### BrawlCrate v0.11 - (9/18/2018)
 - [X] Added support to generate a PAT0 by right clicking a texture in "name.#" format
