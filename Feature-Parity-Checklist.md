@@ -76,7 +76,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] ComboBoxes in the collision editors now properly stretch
 - [X] Various Canary improvements
 - [X] Fix various issues with the fighter list (it's recommended to delete yours to allow the program to initialize a new one)
-- [ ] Fix bug in which opening a recent file that no longer exists would softlock the program
+- [X] Fix bug in which opening a recent file that no longer exists would softlock the program
 - [ ] Fix bug in which exporting a model without a valid skeleton as a dae would crash the program
 - [ ] Fix Force Delete option for MDL0 Objects doing a regular delete call instead
 - [X] Fix various issues surrounding Discord Rich Presence
@@ -93,7 +93,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
   - [X] Textures are now loaded locally from the containing ARC
   - [X] Textures now only load from BRRES's of the same group
   - [X] If textures aren't found in an MDL0's containing BRRES, textures now only load from Texture Datas (or Texture Data Redirects)
-- [ ] Previewing a Collision Data now only shows models from the same ARCEntry Group (with redirect support)
+- [X] Previewing a Collision Data now only shows models from the same ARCEntry Group (with redirect support)
 - [X] HavokData is now parsed as "Havok Data"
 - [ ] AutoMetal setting for models moved to the "G3D Model" section
 - [X] Fix bug in which the Color Smash Utility wouldn't work if the program wasn't opened directly from the executable
@@ -131,13 +131,13 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] ~~Switching branches or repos with Canary now prompts to update~~ (Note: Functionality exists but is disabled)
 - [ ] Update text for blender bone fix
 - [ ] About form now shows additional information
-- [ ] Model stripping no longer prompts to remove shaders (done automatically again)
+- [X] Model stripping no longer prompts to remove shaders (done automatically again)
 - [X] Fix bug where switching to/from Canary would update twice
  
 ### BrawlCrate v0.22 - (2/6/2019)
 - [ ] Add Blender Bone Fix setting when importing DAE files (Removes armature and end bones)
 - [X] Fighter PACs and PCSs now immediately set proper compression and flag as changed when settings are active for it
-- [ ] When deleting a material from a model, prompts to delete the relevant shader if it would go unused
+- [X] When deleting a material from a model, prompts to delete the relevant shader if it would go unused
 - [ ] When deleting an object, now prompts to delete the relevant material if it would go unused
 - [ ] When deleting an object, now properly deletes vertices and normals
 - [ ] Updated info on SubItem ID to reflect current understanding
@@ -155,7 +155,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [ ] Allow DAE imports to have user-defined defaults for wrapping and filtering
 - [X] Fix major issue where exes could potentially get corrupted when overwritten by the updater
 - [ ] Replacing textures from the model preview window no longer throws an error
-- [ ] Deleting a PLT0 before deleting the related TEX0 no longer prompts to delete the PLT0 again
+- [X] Deleting a PLT0 before deleting the related TEX0 no longer prompts to delete the PLT0 again
 - [X] Fix minor issues with the Canary branch-switching functionality
  
 ### BrawlCrate v0.21 Hotfix 2 - (1/24/2019)
@@ -207,7 +207,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] Canary system overhauled to use a more stable hook
  
 ### BrawlCrate v0.18 Hotfix 1 - (12/21/2018)
-- [ ] Display IDs for all relevant BRSAR subnodes
+- [X] Display IDs for all relevant BRSAR subnodes
 - [X] Speed up number entry for Module Editor
 - [X] Fix "Save As" functionality not working at all
 - [X] Fix volume settings not being saved between sessions (despite visually showing them as saved)
@@ -216,11 +216,11 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 ### BrawlCrate v0.18 - (12/10/2018)
 - [ ] Adds support for sawnd importing and exporting for a BRSAR
 - [X] Files now open temporary duplicates, and do not writelock the original file
-- [ ] Group ID is now displayed for RSAR groups
+- [X] Group ID is now displayed for RSAR groups
 - [X] Now shows when an ARC is detected to be a special type (Stage, Fighter, or Item Generation)
-- [ ] Improves PAT0 Generator for Stocks
+- [X] Improves PAT0 Generator for Stocks
 - [X] Adds Binary Flags editor type for stage tables
-- [ ] Decreased splash screen size
+- [ ] ~~Decreased splash screen size~~
 - [X] Section Editor's annotation viewer can now be properly resized
 - [X] Fixes bug where saving a fighter PCS as a PAC would save it with PCS compression
 - [X] Fixes bug in which Stage Table attribute descriptions could be covered up by the attribute type buttons
@@ -270,7 +270,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
   - [X] Now respects multiple subentries for materials
   - [X] Now respects wrapping and filtering for material entries
 - [X] Issues now get reported to https://github.com/BrawlCrate/BrawlCrateIssues/issues
-- [ ] Fixes bugs in which open models would crash when stripped
+- [X] Fixes bugs in which open models would crash when stripped
 - [ ] Fixes bugs in which older MDL0 with messed-up normals would crash when exporting to dae
 - [X] Slightly improve updater speed and lower GitHub API calls made by it (making it and the issue reporter more reliable)
  
@@ -281,7 +281,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
   - [X] Lines can now be moved up and down
 - [X] "Save As" now uses Ctrl+Shift+S as a shortcut, rather than Ctrl+A
 - [X] Export All now puts BRRES's in subfolders to minimize overwrites (Now works for Smashville, for instance)†
-- [ ] Added option to strip a model down to its bones (useful for skeleton stage creation)
+- [X] Added option to strip a model down to its bones (useful for skeleton stage creation)
 - [X] Fixed DPI bug when importing PNGs with palettes on certain systems
 - [X] Removed option to disable palette imports for PNGs (No longer necessary now that the implementation is bug-free)
 - [X] Fixed bug in which BrawlCrate could only properly be updated on the C:/ drive
