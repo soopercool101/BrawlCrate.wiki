@@ -172,25 +172,25 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 ### BrawlCrate v0.21 - (1/14/2019)
 - [X] Add support for native Color Smashing of files
   - [X] Color Smashing can now be properly reverted
-- [ ] Added support for BrawlEx 50CC
+- [X] Added support for BrawlEx 50CC
   - [X] Improved support for CSSC
 - [X] (Re)Add compatibility mode which prevents breaking for older models
 - [X] Adds various settings related to compression
 - [X] Adds setting to auto-play audio nodes
-- [ ] Interpolation Editor now saves selected type when scrolling between nodes
-- [ ] Dragging in an image to replace a TEX0 now shows the texture conversion options
+- [X] Interpolation Editor now saves selected type when scrolling between nodes
+- [X] Dragging in an image to replace a TEX0 now shows the texture conversion options
 - [X] Re-encoding a TEX0 in a way that makes it no longer use a palette now deletes unused palettes
 - [ ] Updated license information
-- [ ] Various 50CC fixes
+- [X] Various 50CC fixes
 - [X] Fix issue where certain modules could not be opened
-- [ ] Fix corruption/crashing when cancelling a change for BRSAR sounds
+- [X] Fix corruption/crashing when cancelling a change for BRSAR sounds
 - [X] Fix CSSC nodes crashing when encountering an unrecognized color
-- [ ] Fix issue where sorting a BRRES folder would not properly flag a node as needing saving
-- [ ] Fix crashing errors when importing/exporting sawnd files
+- [X] Fix issue where sorting a BRRES folder would not properly flag a node as needing saving
+- [ ] ~~Fix crashing errors when importing/exporting sawnd files~~
  
 ### BrawlCrate v0.20 - (12/28/2019)
-- [ ] Added complete support for DukeItOut's 50 Costume Code featured in Legacy TE 2.1
-  - [ ] Right click a stock texture in Info.pac to convert between the two systems
+- [X] Added complete support for DukeItOut's 50 Costume Code featured in Legacy TE 2.1
+  - [X] Right click a stock texture in Info.pac to convert between the two systems
  
 ### BrawlCrate v0.19 Hotfix 1 - (12/27/2018)
 - [X] Fix issue where InfoIndex editing for BRSAR entries only worked up to 255 (0x000000FF) 
@@ -214,7 +214,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] Fix broken "Close All Open Windows" functionality in updater
  
 ### BrawlCrate v0.18 - (12/10/2018)
-- [ ] Adds support for sawnd importing and exporting for a BRSAR
+- [ ] ~~Adds support for sawnd importing and exporting for a BRSAR~~
 - [X] Files now open temporary duplicates, and do not writelock the original file
 - [X] Group ID is now displayed for RSAR groups
 - [X] Now shows when an ARC is detected to be a special type (Stage, Fighter, or Item Generation)
@@ -246,7 +246,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] Updater can now receive warnings which when received will force manual input before automatically updating
 - [X] Added support for switching to BrawlCrate Canary builds (Which get recompiled almost every commit to source)
 - [X] "Sub Item ID" now parsed as "Costume ID", matching BrawlBox v0.78†
-- [ ] "Sort Items" now uses Ctrl+I as a shortcut
+- [ ] ~~"Sort Items" now uses Ctrl+I as a shortcut~~
 - [X] OpenTK updated from v1.1.0.0 to v3.0.1.0
 - [X] Octokit updated from v0.5.2.0 to v0.32.0.0
 - [X] Improve general updater speed
@@ -257,7 +257,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] Fix bug in which "No Updates Found" message would not show when manually checking for updates
 - [X] Fix bug in which updater would somewhat regularly encounter GitHub's API call limits
 - [X] Fix bug in which model previewers would lag when the alt key is pressed†
-- [ ] Fix bug in which viewing `<Null>`-named ARCs would crash the model viewer
+- [X] Fix bug in which viewing `<Null>`-named ARCs would crash the model viewer
 - [X] Fix bug in which closing multiple BrawlCrate windows at once would throw an error
 - [X] Fix bug in which documentation updated success message would parse incorrectly
 - [X] Fix rare bug in which auto-updater could cause bootlock unless booting without internet
@@ -271,7 +271,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
   - [X] Now respects wrapping and filtering for material entries
 - [X] Issues now get reported to https://github.com/BrawlCrate/BrawlCrateIssues/issues
 - [X] Fixes bugs in which open models would crash when stripped
-- [ ] Fixes bugs in which older MDL0 with messed-up normals would crash when exporting to dae
+- [X] Fixes bugs in which older MDL0 with messed-up normals would crash when exporting to dae
 - [X] Slightly improve updater speed and lower GitHub API calls made by it (making it and the issue reporter more reliable)
  
 ### BrawlCrate v0.15 - (11/10/2018)
