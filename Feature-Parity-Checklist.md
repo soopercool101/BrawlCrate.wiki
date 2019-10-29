@@ -374,10 +374,10 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] Allow clicking of links from Stage Table descriptions
 
 ### BrawlCrate v0.12 - (10/2/2018)
-- [ ] Added support to offset a particular frame on a PAT0, moving frames after it
-- [ ] PAT0 animation preview now checks the preview loop contextually
-- [ ] Inputting a single number into a Vector will now fill all values for the vector with the inputted value
-- [ ] Contextual loop checking is now a setting in the model viewer settings
+- [X] Added support to offset a particular frame on a PAT0, moving frames after it
+- [X] PAT0 animation preview now checks the preview loop contextually
+- [X] Inputting a single number into a Vector will now fill all values for the vector with the inputted value
+- [X] Contextual loop checking is now a setting in the model viewer settings
 - [X] Added toggle (5 key) to turn on/off all overlays in the model viewer
 - [ ] Export all now asks for Model format if there are any models
 - [X] Collision Editor improvements
@@ -410,7 +410,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [ ] Fixed bug in which rendering a gif would always change the loop preview for the animation to off
 
 ### BrawlCrate v0.11 - (9/18/2018)
-- [ ] Added support to generate a PAT0 by right clicking a texture in "name.#" format
+- [X] Added support to generate a PAT0 by right clicking a texture in "name.#" format
 - [X] Added support to save ARCs as multi-file stages (STGMARIOPAST, STGMETALGEAR, STGVILLAGE, STGTENGAN)
 - [X] Add support for GET1 and GNDV editing
 - [X] Add support for Version and ExtParam editing for BLOC files
@@ -533,7 +533,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
   - [X] Status (Normal/Metal/Invisible)
  
 ### StageBox v0.8 - (7/15/2018)
-- [ ] Model viewer now defaults to a black background on stages
+- [X] Model viewer now defaults to a black background on stages *(Note: Now a setting)*
 - [X] ARC and BRRES files now show a total for models, facepoints, vertices, triangles, and nodes within them
 - [X] Added error handling on regular collision editor to only allow ledges where they make sense
 - [X] Splitting a collision plane with a new point properly maintains the collision's properties for both sides
