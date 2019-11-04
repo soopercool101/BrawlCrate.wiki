@@ -21,8 +21,8 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] Property grid no longer expands all items by default
  
 ### BrawlCrate v0.26 - (5/16/2019)
-- [ ] Metal material generation should completely match Brawl
-- [ ] Metal Texture is now saved as a property and is used when generating metals (including using AutoMetal)
+- [X] Metal material generation should completely match Brawl
+- [X] Metal Texture is now saved as a property and is used when generating metals (including using AutoMetal)
 - [X] RTSC Entries now show slot # in their name
 - [X] Shaders now parse with a space in their name
 - [ ] ~~COLLADA dae files now serialize as v1.4.1 rather than v1.5.0~~ (Broken)
@@ -31,9 +31,9 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] Property Grid now saves position when switching between two objects of the same type
 - [X] Fix texture rendering to match Brawl when previewing PAT0 animations
 - [ ] Fix crash bugs on model import
-- [ ] Add various additional shortcut keys
+- [X] Add various additional shortcut keys
 - [ ] Improve organization and fix typos on Model Previewer
-- [ ] MDL0 Mirroring functions now properly update the preview
+- [ ] ~~MDL0 Mirroring functions now properly update the preview~~
 - [ ] Improve text updating for entry names
 
 ### BrawlCrate v0.25c - (5/3/2019)
@@ -46,7 +46,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] Canary now uses AppVeyor deployment
 - [ ] ~~Outdated unedited fighter lists now automatically rebuild~~ (Unnecessary, they should be updated by now)
 - [X] PAT0 now properly shows SharedTEX0s in the preview
-- [ ] Fix crash when importing Indexed8 pngs which do not have valid palettes
+- [X] Fix crash when importing Indexed8 pngs which do not have valid palettes
 - [ ] Fix crashes when previewing a MDL0 Object that has been recently edited
 - [ ] Fix bug where importing a DAE could instantiate bones with NaN transform values
 - [X] Fix bug where recent files list only populated when opening from File -> Open rather than opening a file directly
@@ -57,7 +57,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
  
 ### BrawlCrate v0.25b - (4/17/2019)
 - [X] Integrate Color Smash 3.0's variable palette count system
-- [ ] Fix tab behavior for two-string input dialog box
+- [ ] ~~Fix tab behavior for two-string input dialog box~~
  
 ### BrawlCrate v0.25 Hotfix 1 - (4/15/2019)
 - [X] Fix bug in which directly opening a file would cause crashes
@@ -95,7 +95,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
   - [X] If textures aren't found in an MDL0's containing BRRES, textures now only load from Texture Datas (or Texture Data Redirects)
 - [X] Previewing a Collision Data now only shows models from the same ARCEntry Group (with redirect support)
 - [X] HavokData is now parsed as "Havok Data"
-- [ ] AutoMetal setting for models moved to the "G3D Model" section
+- [X] AutoMetal setting for models moved to the "G3D Model" section
 - [X] Fix bug in which the Color Smash Utility wouldn't work if the program wasn't opened directly from the executable
 - [X] Fix bug where disabling documentation updates would prevent any future updates from being recieved by the program
 - [X] Fix bug in which if an in-progress download of update files was interrupted, your installation would be deleted
@@ -107,13 +107,13 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [ ] Size calculation for ARCs no longer rebuilds certain ARC Entries
  
 ### BrawlCrate v0.23 Hotfix 1 - (2/27/2019)
-- [ ] Add sorting option to MDL0 Groups as well as animations
+- [X] Add sorting option to MDL0 Groups as well as animations
 - [ ] Add uncompressed size listing in bytes for all resource nodes
-- [ ] Import Existing Object for MDL0s moved into Import Asset submenu
-- [ ] Cull Mode is now set to Cull_Inside for new materials
+- [X] Import Existing Object for MDL0s moved into Import Asset submenu
+- [X] Cull Mode is now set to Cull_Inside for new materials
 - [X] Color Smash import uses new method by default
 - [X] Update documentation to v0.23.0
-- [ ] Material Culling description updated to a more detailed one by Xen
+- [X] Material Culling description updated to a more detailed one by Xen
 - [X] Rich Presence DLL now deleted by the updater
 - [X] Fix bug where Color Smash utility would be corrupted in certain builds
 - [X] Fix bug in which subsequent color smash temp files would not be deleted if any output file failed
@@ -124,10 +124,10 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
  
 ### BrawlCrate v0.23 - (2/23/2019)
 - [X] Add Discord Rich Presence (customizable via the settings menu)
-- [ ] Add experimental AutoMetal option, which automatically updates metal materials as you work on a model
-- [ ] Add force delete option to MDL0 Objects
+- [X] Add experimental AutoMetal option, which automatically updates metal materials as you work on a model
+- [ ] ~~Add force delete option to MDL0 Objects~~
 - [X] ~~Can now switch forks with Canary~~ (Note: Functionality exists but is disabled)
-- [ ] Stock icons now always suggest CI4 encoding
+- [ ] ~~Stock icons now always suggest CI4 encoding~~
 - [X] ~~Switching branches or repos with Canary now prompts to update~~ (Note: Functionality exists but is disabled)
 - [ ] Update text for blender bone fix
 - [ ] About form now shows additional information
@@ -138,23 +138,23 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [ ] Add Blender Bone Fix setting when importing DAE files (Removes armature and end bones)
 - [X] Fighter PACs and PCSs now immediately set proper compression and flag as changed when settings are active for it
 - [X] When deleting a material from a model, prompts to delete the relevant shader if it would go unused
-- [ ] When deleting an object, now prompts to delete the relevant material if it would go unused
-- [ ] When deleting an object, now properly deletes vertices and normals
-- [ ] Updated info on SubItem ID to reflect current understanding
+- [X] When deleting an object, now prompts to delete the relevant material if it would go unused
+- [X] When deleting an object, now properly deletes vertices and normals
+- [X] Updated info on SubItem ID to reflect current understanding
 - [ ] ~~OpenTK reverted to v1.1.0.0 to increase compatibility~~ Keeping latest version for the rewrite.
 - [X] Updater's batch file cmd window is now hidden
 - [X] Improve texture importing's detection of inverted alpha
-- [ ] Speed up and improve CHR0 from bone position generation
+- [ ] ~~Speed up and improve CHR0 from bone position generation~~
 - [ ] No longer imports null bones that don't have a skin wrap
-- [ ] Fixes in-game crashes with the metal generation script
+- [X] Fixes in-game crashes with the metal generation script
 - [ ] ~~Files are now deleted before export to potentially prevent overwriting issues~~
-- [ ] Fix crashes when adding animations from the preview window
+- [X] Fix crashes when adding animations from the preview window
  
 ### BrawlCrate v0.21 Hotfix 3 - (1/29/2019)
-- [ ] Add direct import for Color-Smashable textures
+- [X] Add direct import for Color-Smashable textures
 - [ ] Allow DAE imports to have user-defined defaults for wrapping and filtering
 - [X] Fix major issue where exes could potentially get corrupted when overwritten by the updater
-- [ ] Replacing textures from the model preview window no longer throws an error
+- [X] Replacing textures from the model preview window no longer throws an error
 - [X] Deleting a PLT0 before deleting the related TEX0 no longer prompts to delete the PLT0 again
 - [X] Fix minor issues with the Canary branch-switching functionality
  
