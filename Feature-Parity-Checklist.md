@@ -13,7 +13,7 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
 - [X] Fix issue where an exported DAE could not be reimported
 - [X] Fix bug in which vertex edits could not be saved
 - [X] Fix bug in which Final Smash flags for Fighter Configs switched the None/Single flag
-- [ ] Fix bug in which generating metal materials for a model that doesn't currently have them would result in the metal texture being set to "`<null>`"
+- [X] Fix bug in which generating metal materials for a model that doesn't currently have them would result in the metal texture being set to "`<null>`"
 - [X] Fix bug in which exporting a model with "`<null>`" textures would crash the program
  
 ### BrawlCrate v0.26 Hotfix 1 - (5/16/2019)
@@ -102,13 +102,13 @@ For bugfixes, a checkmark indicates that the indicated bug is definitively not i
  
 ### BrawlCrate v0.23 Hotfix 2 - (3/8/2019)
 - [X] Update documentation to v0.23.1
-- [ ] Size calculation is now disabled in Compatibility mode
-- [ ] Size calculation no longer breaks REL Section 5 population
-- [ ] Size calculation for ARCs no longer rebuilds certain ARC Entries
+- [ ] ~~Size calculation is now disabled in Compatibility mode~~
+- [X] Size calculation no longer breaks REL Section 5 population
+- [X] Size calculation for ARCs no longer rebuilds certain ARC Entries
  
 ### BrawlCrate v0.23 Hotfix 1 - (2/27/2019)
 - [X] Add sorting option to MDL0 Groups as well as animations
-- [ ] Add uncompressed size listing in bytes for all resource nodes
+- [X] Add uncompressed size listing in bytes for all resource nodes
 - [X] Import Existing Object for MDL0s moved into Import Asset submenu
 - [X] Cull Mode is now set to Cull_Inside for new materials
 - [X] Color Smash import uses new method by default
